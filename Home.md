@@ -58,3 +58,13 @@ create usuarioDAo
 ![Captura de pantalla (36)](https://user-images.githubusercontent.com/51369982/58931370-1bb69100-8725-11e9-90fa-8ebea2013bf6.png)
 ![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931409-3be65000-8725-11e9-875a-7cb70519af2b.png)
 ![Captura de pantalla (38)](https://user-images.githubusercontent.com/51369982/58931461-63d5b380-8725-11e9-8a1b-69322e67fc18.png)
+ create usuarioDataModel
+![Captura de pantalla (39)](https://user-images.githubusercontent.com/51369982/58931492-7fd95500-8725-11e9-9b1a-a05d91cc4711.png)
+![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931597-dd6da180-8725-11e9-9b73-bfc24c55e065.png)
+![Captura de pantalla (53)](https://user-images.githubusercontent.com/51369982/58931731-71d80400-8726-11e9-8e3f-6098970da2ac.png)
+![Captura de pantalla (42)](https://user-images.githubusercontent.com/51369982/58931749-8ae0b500-8726-11e9-84de-5d6bea24ca2e.png)
+![Captura de pantalla (43)](https://user-images.githubusercontent.com/51369982/58931786-acda3780-8726-11e9-8536-4d68dcf4f794.png)
+![Captura de pantalla (51)](https://user-images.githubusercontent.com/51369982/58931880-07739380-8727-11e9-8ffb-426ad1a2133e.png)
+![Captura de pantalla (54)](https://user-images.githubusercontent.com/51369982/58931932-4570b780-8727-11e9-825b-628c3cf1b3a5.png)
+![Captura de pantalla (55)](https://user-images.githubusercontent.com/51369982/58931948-58838780-8727-11e9-89fd-d530ecc9a78e.png)
+
