@@ -85,9 +85,11 @@ we do the same to obtain the country and gender information that we are using in
 ![Captura de pantalla (56)](https://user-images.githubusercontent.com/51369982/58976104-4c7de100-878c-11e9-89f4-1699610baff4.png)
 ![Captura de pantalla (57)](https://user-images.githubusercontent.com/51369982/58976173-71725400-878c-11e9-8cea-a314d825c820.png)
 
+Stored the information and without any error we proceed to update our database.
 
 ![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931409-3be65000-8725-11e9-875a-7cb70519af2b.png)
 ![Captura de pantalla (38)](https://user-images.githubusercontent.com/51369982/58931461-63d5b380-8725-11e9-8a1b-69322e67fc18.png)
+
  create usuarioDataModel
 ![Captura de pantalla (39)](https://user-images.githubusercontent.com/51369982/58931492-7fd95500-8725-11e9-9b1a-a05d91cc4711.png)
 ![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931597-dd6da180-8725-11e9-9b73-bfc24c55e065.png)
