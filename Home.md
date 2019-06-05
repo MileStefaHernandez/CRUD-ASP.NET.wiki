@@ -32,13 +32,24 @@ Models: classes that represent the data of the application. The model classes us
 6. Drivers: classes that control browser requests. They retrieve the model data and call view templates that return a response. In an MVC application, the view only shows information; the controller controls the interaction of the users and the data they enter, and responds to them. For example, the controller controls the routing data and query string values ​​and passes these values ​​to the model. The model can use these values ​​to consult the database. In the same way as creamoas our model we also create our controller
 
 ![Captura de pantalla (13)](https://user-images.githubusercontent.com/51369982/58930378-aea0fc80-8720-11e9-8a11-4aa1dd3bd083.png)
+
+We use the third option since you are going to work from scratch with our controller.
+
 ![Captura de pantalla (14)](https://user-images.githubusercontent.com/51369982/58930401-cd06f800-8720-11e9-9930-cae6857b2cb8.png)
+
+Remember to give our controller a name
+
 ![Captura de pantalla (15)](https://user-images.githubusercontent.com/51369982/58930435-fb84d300-8720-11e9-930f-ebd3274755e7.png)
 ![Captura de pantalla (16)](https://user-images.githubusercontent.com/51369982/58930458-11929380-8721-11e9-8272-7c762ea49194.png)
-7. Create Views
+
+7. Views: Views are the components that show the user interface (UI) of the application. In general, this user interface shows the model data. We make one so that we can observe our app
+
 ![Captura de pantalla (17)](https://user-images.githubusercontent.com/51369982/58930494-4a326d00-8721-11e9-82fc-abaf951bddbc.png)
 ![Captura de pantalla (18)](https://user-images.githubusercontent.com/51369982/58930528-6c2bef80-8721-11e9-912b-140c0aeb3293.png)
 ![Captura de pantalla (52)](https://user-images.githubusercontent.com/51369982/58930691-199f0300-8722-11e9-9ad4-a77f4fb292c5.png)
+
+So far we have created the MVC that will allow the creation of our CRUD only we have the programming of each of them to be visible our app.
+
 ...
 ...
  Create Table Data access
