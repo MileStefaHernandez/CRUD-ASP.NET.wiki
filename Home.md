@@ -11,6 +11,7 @@ In this course you will learn the basics to perform the 4 basic operations for t
 2. When giving new project gives us the option to apply the framework so we select web-> ASP.NET Application (.Net framewok) -> Accept remember to name our project
 
 ![Captura de pantalla (5)](https://user-images.githubusercontent.com/51369982/58926019-44cc2700-870f-11e9-8692-3e760aeaf40d.png)
+
 ![Captura de pantalla (9)](https://user-images.githubusercontent.com/51369982/58926056-61685f00-870f-11e9-88e5-db7caaeb12f6.png)
 
 3. It takes us to the next option which will allow us to use the framework to get the correct way there then we select -> MVC -> Accept.
@@ -26,7 +27,9 @@ In this course you will learn the basics to perform the 4 basic operations for t
 Models: classes that represent the data of the application. The model classes use validation logic to apply the business rules for that data. Typically, model objects retrieve and store the state of the model in a database. In this tutorial, a Movie model retrieves movie data from a database, provides it to the view, or updates it. The updated data is written in a database. According to this we proceed to create our model.
 
 ![Captura de pantalla (10)](https://user-images.githubusercontent.com/51369982/58930087-ab594100-871f-11e9-91cd-f46310a1070e.png)
+
 ![Captura de pantalla (11)](https://user-images.githubusercontent.com/51369982/58930269-3f2b0d00-8720-11e9-8fe4-291e2f4baf18.png)
+
 ![Captura de pantalla (12)](https://user-images.githubusercontent.com/51369982/58930318-6b468e00-8720-11e9-8325-f1d40636302e.png)
 
 6. Drivers: classes that control browser requests. They retrieve the model data and call view templates that return a response. In an MVC application, the view only shows information; the controller controls the interaction of the users and the data they enter, and responds to them. For example, the controller controls the routing data and query string values ​​and passes these values ​​to the model. The model can use these values ​​to consult the database. In the same way as creamoas our model we also create our controller
@@ -40,6 +43,7 @@ We use the third option since you are going to work from scratch with our contro
 Remember to give our controller a name
 
 ![Captura de pantalla (15)](https://user-images.githubusercontent.com/51369982/58930435-fb84d300-8720-11e9-930f-ebd3274755e7.png)
+
 ![Captura de pantalla (16)](https://user-images.githubusercontent.com/51369982/58930458-11929380-8721-11e9-8272-7c762ea49194.png)
 
 7. Views: Views are the components that show the user interface (UI) of the application. In general, this user interface shows the model data. We make one so that we can observe our app
@@ -50,39 +54,51 @@ Remember to give our controller a name
 
 So far we have created the MVC that will allow the creation of our CRUD only we have the programming of each of them to be visible our app.
 
-...
-...
- Create Table Data access
+ ## **Create Table Data access**
+Add a new folder with your respective name; Once created our folder we proceed to create a new model that will allow us to consult - delete - update data that are in the model but when modified they will be reflected in the view.
+
 ![Captura de pantalla (20)](https://user-images.githubusercontent.com/51369982/58930755-73073200-8722-11e9-92fc-b01d5fe298da.png)
+
 ![Captura de pantalla (21)](https://user-images.githubusercontent.com/51369982/58930809-b82b6400-8722-11e9-9fc5-de40bd82ca21.png)
-create usuarioDAo
+## **create userDao**
+the name that we will give you is Dao user then with the programming you will understand it better.
 ![Captura de pantalla (23)](https://user-images.githubusercontent.com/51369982/58930855-fcb6ff80-8722-11e9-8ba3-fb3d8656e832.png)
+
 ![Captura de pantalla (24)](https://user-images.githubusercontent.com/51369982/58930918-253ef980-8723-11e9-90bf-cf53941e0038.png)
- Create DAta model UsuarioDataModel
+
+ ## **Create Data model UserDataModel**
 
 ![Captura de pantalla (26)](https://user-images.githubusercontent.com/51369982/58930962-59b2b580-8723-11e9-8f13-576f3b3d5b9f.png)
-![Captura de pantalla (27)](https://user-images.githubusercontent.com/51369982/58931021-97afd980-8723-11e9-947a-543c49d3d8dd.png)
- Create UsuarioDataModel (Base de datos)
-The MVC object controls the task of connecting to the database and assigning objects to the records in the database. The database context is registered with the dependency insertion container in the file's file, here we will create our database so that it can later be visible.
 
-Go to the server browser -> data connection -> create a new database remember to name our database and then call it in our MVC
+![Captura de pantalla (27)](https://user-images.githubusercontent.com/51369982/58931021-97afd980-8723-11e9-947a-543c49d3d8dd.png)
+
+ ## **Create UsuarioDataModel (DataBase)
+The MVC object controls the task of connecting to the database and assigning objects to the records in the database. The database context is registered with the dependency insertion container in the file's file, here we will create our database so that it can later be visible.
+Go to the server browser -> data connection -> create a new database remember to name our database and then call it in our MVC.
 
 ![Captura de pantalla (28)](https://user-images.githubusercontent.com/51369982/58931073-d9d91b00-8723-11e9-9211-019dfc4ceb71.png)
+
 ![Captura de pantalla (30)](https://user-images.githubusercontent.com/51369982/58931132-14db4e80-8724-11e9-83aa-23c56addb177.png)
+
 ![Captura de pantalla (31)](https://user-images.githubusercontent.com/51369982/58931174-418f6600-8724-11e9-81da-4f63b2795475.png)
+
 ![Captura de pantalla (32)](https://user-images.githubusercontent.com/51369982/58931217-78657c00-8724-11e9-9fec-34abd2ed8948.png)
 
- Create Table Users
+## **Create Table Users**
 Created our database we proceed to create a table where the user's data will be stored with necessary information in this way we give the option -> Add new table and access the user's information.
 
 ![Captura de pantalla (33)](https://user-images.githubusercontent.com/51369982/58931263-ae0a6500-8724-11e9-9f93-dfcb3e2d5896.png)
+
 ![Captura de pantalla (34)](https://user-images.githubusercontent.com/51369982/58931327-ef027980-8724-11e9-9b89-656e6c996955.png)
+
 ![Captura de pantalla (35)](https://user-images.githubusercontent.com/51369982/58931347-06d9fd80-8725-11e9-8fc2-8b01a838383f.png)
 
 we do the same to obtain the country and gender information that we are using in this case; Here we must take into account the name of the table and the way in which the gender and country table interact with the foreign key that we will assign.
 
 ![Captura de pantalla (36)](https://user-images.githubusercontent.com/51369982/58931370-1bb69100-8725-11e9-90fa-8ebea2013bf6.png)
+
 ![Captura de pantalla (56)](https://user-images.githubusercontent.com/51369982/58976104-4c7de100-878c-11e9-89f4-1699610baff4.png)
+
 ![Captura de pantalla (57)](https://user-images.githubusercontent.com/51369982/58976173-71725400-878c-11e9-8cea-a314d825c820.png)
 
 Stored the information and without any error we proceed to update our database.
@@ -90,22 +106,26 @@ Stored the information and without any error we proceed to update our database.
 ![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931409-3be65000-8725-11e9-875a-7cb70519af2b.png)
 ![Captura de pantalla (38)](https://user-images.githubusercontent.com/51369982/58931461-63d5b380-8725-11e9-8a1b-69322e67fc18.png)
 
- create usuarioDataModel
+ ## **Create UserDataModel**
 
 To be able to call our database from the model we are going to create a folder with your name that we want to give you. We give it the name -> Add-> New elmento -> select Data -> the first option -> when we add the name it is necessary that it recognizes it as .edmx so that what is stored in the database can be visible in the view.
 
 ![Captura de pantalla (39)](https://user-images.githubusercontent.com/51369982/58931492-7fd95500-8725-11e9-9b1a-a05d91cc4711.png)
+
 ![Captura de pantalla (53)](https://user-images.githubusercontent.com/51369982/58931731-71d80400-8726-11e9-8e3f-6098970da2ac.png)
 
-followed by another option that works with the database that depends on the database that we have, we will handle the first option -> EF design from the database -> next.
+Followed by another option that works with the database that depends on the database that we have, we will handle the first option -> EF design from the database -> next.
 
 ![Captura de pantalla (42)](https://user-images.githubusercontent.com/51369982/58931749-8ae0b500-8726-11e9-84de-5d6bea24ca2e.png)
 
 Here we create the database that we will call from the model, it gives us an automatic name and we only tell it -> next -> we select the tables with which we will work and -> next -> accept -> accept and we have created our access to the database that we will then call from the model.
 
 ![Captura de pantalla (43)](https://user-images.githubusercontent.com/51369982/58931786-acda3780-8726-11e9-8536-4d68dcf4f794.png)
+
 ![Captura de pantalla (51)](https://user-images.githubusercontent.com/51369982/58931880-07739380-8727-11e9-8ffb-426ad1a2133e.png)
+
 ![Captura de pantalla (54)](https://user-images.githubusercontent.com/51369982/58931932-4570b780-8727-11e9-825b-628c3cf1b3a5.png)
+
 ![Captura de pantalla (55)](https://user-images.githubusercontent.com/51369982/58931948-58838780-8727-11e9-89fd-d530ecc9a78e.png)
 
 When we accept it, it creates a diagram in which the tables are related to each other and in this way we will have access to the elements of the tables.
