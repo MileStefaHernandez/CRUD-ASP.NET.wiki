@@ -20,11 +20,17 @@ In this course you will learn the basics to perform the 4 basic operations for t
 4. Once our project has been created, a series of folders should appear to make a mess of ourselves. All this is automatic of visual study.
 
 ![Captura de pantalla (8)](https://user-images.githubusercontent.com/51369982/58926165-d20f7b80-870f-11e9-8b68-9fc84082cc59.png)
-5. Create Model
+
+5. The architecture pattern of Model-View-Controller (MVC) separates an application into three main components: Model, view and controller. The MVC pattern helps create applications that are easier to update and test than traditional monolithic applications. MVC-based applications contain: Model, Controller and View.
+
+Models: classes that represent the data of the application. The model classes use validation logic to apply the business rules for that data. Typically, model objects retrieve and store the state of the model in a database. In this tutorial, a Movie model retrieves movie data from a database, provides it to the view, or updates it. The updated data is written in a database. According to this we proceed to create our model.
+
 ![Captura de pantalla (10)](https://user-images.githubusercontent.com/51369982/58930087-ab594100-871f-11e9-91cd-f46310a1070e.png)
 ![Captura de pantalla (11)](https://user-images.githubusercontent.com/51369982/58930269-3f2b0d00-8720-11e9-8fe4-291e2f4baf18.png)
 ![Captura de pantalla (12)](https://user-images.githubusercontent.com/51369982/58930318-6b468e00-8720-11e9-8325-f1d40636302e.png)
-6 Create Controller
+
+6. Drivers: classes that control browser requests. They retrieve the model data and call view templates that return a response. In an MVC application, the view only shows information; the controller controls the interaction of the users and the data they enter, and responds to them. For example, the controller controls the routing data and query string values ​​and passes these values ​​to the model. The model can use these values ​​to consult the database. In the same way as creamoas our model we also create our controller
+
 ![Captura de pantalla (13)](https://user-images.githubusercontent.com/51369982/58930378-aea0fc80-8720-11e9-8a11-4aa1dd3bd083.png)
 ![Captura de pantalla (14)](https://user-images.githubusercontent.com/51369982/58930401-cd06f800-8720-11e9-9930-cae6857b2cb8.png)
 ![Captura de pantalla (15)](https://user-images.githubusercontent.com/51369982/58930435-fb84d300-8720-11e9-930f-ebd3274755e7.png)
