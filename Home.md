@@ -71,7 +71,10 @@ Go to the server browser -> data connection -> create a new database remember to
 ![Captura de pantalla (30)](https://user-images.githubusercontent.com/51369982/58931132-14db4e80-8724-11e9-83aa-23c56addb177.png)
 ![Captura de pantalla (31)](https://user-images.githubusercontent.com/51369982/58931174-418f6600-8724-11e9-81da-4f63b2795475.png)
 ![Captura de pantalla (32)](https://user-images.githubusercontent.com/51369982/58931217-78657c00-8724-11e9-9fec-34abd2ed8948.png)
- create Table usuarios
+
+ Create Table Users
+Created our database we proceed to create a table where the user's data will be stored with necessary information in this way we give the option -> Add new table and access the user's information.
+
 ![Captura de pantalla (33)](https://user-images.githubusercontent.com/51369982/58931263-ae0a6500-8724-11e9-9f93-dfcb3e2d5896.png)
 ![Captura de pantalla (34)](https://user-images.githubusercontent.com/51369982/58931327-ef027980-8724-11e9-9b89-656e6c996955.png)
 ![Captura de pantalla (35)](https://user-images.githubusercontent.com/51369982/58931347-06d9fd80-8725-11e9-8fc2-8b01a838383f.png)
