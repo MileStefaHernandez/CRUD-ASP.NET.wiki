@@ -20,5 +20,16 @@ In this course you will learn the basics to perform the 4 basic operations for t
 4. Once our project has been created, a series of folders should appear to make a mess of ourselves. All this is automatic of visual study.
 
 ![Captura de pantalla (8)](https://user-images.githubusercontent.com/51369982/58926165-d20f7b80-870f-11e9-8b68-9fc84082cc59.png)
-5.
+5. Create Model
 ![Captura de pantalla (10)](https://user-images.githubusercontent.com/51369982/58930087-ab594100-871f-11e9-91cd-f46310a1070e.png)
+![Captura de pantalla (11)](https://user-images.githubusercontent.com/51369982/58930269-3f2b0d00-8720-11e9-8fe4-291e2f4baf18.png)
+![Captura de pantalla (12)](https://user-images.githubusercontent.com/51369982/58930318-6b468e00-8720-11e9-8325-f1d40636302e.png)
+6 Create Controller
+![Captura de pantalla (13)](https://user-images.githubusercontent.com/51369982/58930378-aea0fc80-8720-11e9-8a11-4aa1dd3bd083.png)
+![Captura de pantalla (14)](https://user-images.githubusercontent.com/51369982/58930401-cd06f800-8720-11e9-9930-cae6857b2cb8.png)
+![Captura de pantalla (15)](https://user-images.githubusercontent.com/51369982/58930435-fb84d300-8720-11e9-930f-ebd3274755e7.png)
+![](![Captura de pantalla (16)](https://user-images.githubusercontent.com/51369982/58930458-11929380-8721-11e9-8272-7c762ea49194.png)
+7. Create Views
+![Captura de pantalla (17)](https://user-images.githubusercontent.com/51369982/58930494-4a326d00-8721-11e9-82fc-abaf951bddbc.png)
+![Captura de pantalla (18)](https://user-images.githubusercontent.com/51369982/58930528-6c2bef80-8721-11e9-912b-140c0aeb3293.png)
+![Captura de pantalla (52)](https://user-images.githubusercontent.com/51369982/58930691-199f0300-8722-11e9-9ad4-a77f4fb292c5.png)
