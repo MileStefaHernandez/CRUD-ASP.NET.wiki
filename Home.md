@@ -60,19 +60,19 @@ Add a new folder with your respective name; Once created our folder we proceed t
 ![Captura de pantalla (20)](https://user-images.githubusercontent.com/51369982/58930755-73073200-8722-11e9-92fc-b01d5fe298da.png)
 
 ![Captura de pantalla (21)](https://user-images.githubusercontent.com/51369982/58930809-b82b6400-8722-11e9-9fc5-de40bd82ca21.png)
-## **create userDao**
+## **Create UserDao**
 the name that we will give you is Dao user then with the programming you will understand it better.
 ![Captura de pantalla (23)](https://user-images.githubusercontent.com/51369982/58930855-fcb6ff80-8722-11e9-8ba3-fb3d8656e832.png)
 
 ![Captura de pantalla (24)](https://user-images.githubusercontent.com/51369982/58930918-253ef980-8723-11e9-90bf-cf53941e0038.png)
 
- ## **Create Data model UserDataModel**
+ ## **Create Data Model UserDataModel**
 
 ![Captura de pantalla (26)](https://user-images.githubusercontent.com/51369982/58930962-59b2b580-8723-11e9-8f13-576f3b3d5b9f.png)
 
 ![Captura de pantalla (27)](https://user-images.githubusercontent.com/51369982/58931021-97afd980-8723-11e9-947a-543c49d3d8dd.png)
 
- ## **Create UsuarioDataModel (DataBase)
+ ## **Create UsuarioDataModel (DataBase)**
 The MVC object controls the task of connecting to the database and assigning objects to the records in the database. The database context is registered with the dependency insertion container in the file's file, here we will create our database so that it can later be visible.
 Go to the server browser -> data connection -> create a new database remember to name our database and then call it in our MVC.
 
