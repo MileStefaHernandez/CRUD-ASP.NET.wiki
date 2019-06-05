@@ -1,8 +1,6 @@
 # **Creation of a CRUD with ruby ​​ASP.NET**
 ## **Description**
-In this course you will learn the basics to perform the 4 basic operations for the development of systems Create, Retrieve, Update, Delete, using Entity FrameWork and the Repository pattern. 
-We will create an empty ASP.NET MVC project from Visual Studio that you can download from the Microsoft site
-We are going to use the Microsoft SQL Server database in its version 2017 Express edition, downloading it from the Microsoft site.
+In this course you will learn the basics to perform the 4 basic operations for the development of systems Create, Retrieve, Update, Delete, using Entity FrameWork and the Repository pattern.We will create an empty ASP.NET MVC project from Visual Studio that you can download from the Microsoft site. We are going to use the Microsoft SQL Server database in its version 2017 Express edition, downloading it from the Microsoft site.
 
 ![imagen de inicio](https://user-images.githubusercontent.com/51369982/58925857-b2c41e80-870e-11e9-9b93-94685a5dd0f2.PNG)
 1. Select file-> new -> project like this:
