@@ -132,3 +132,7 @@ When we accept it, it creates a diagram in which the tables are related to each 
 
 ![Captura de pantalla (49)](https://user-images.githubusercontent.com/51369982/58932014-8cf74380-8727-11e9-9b5c-a450efdae72a.png)
 
+## **Programming MVC**
+So far what we have done is: create our MVC, database, user data model (connection to the database) now we proceed to the programming of our MVC so that we can make our CRUD according to the data we have.``````
+`https://github.com/MileStefaHernandez/CRUD-ASP.NET/blob/master/Model/UsuarioModel`
+
