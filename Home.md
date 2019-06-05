@@ -72,7 +72,7 @@ the name that we will give you is Dao user then with the programming you will un
 
 ![Captura de pantalla (27)](https://user-images.githubusercontent.com/51369982/58931021-97afd980-8723-11e9-947a-543c49d3d8dd.png)
 
- ## **Create UsuarioDataModel (DataBase)**
+ ## **Create UserDataModel (DataBase)**
 The MVC object controls the task of connecting to the database and assigning objects to the records in the database. The database context is registered with the dependency insertion container in the file's file, here we will create our database so that it can later be visible.
 Go to the server browser -> data connection -> create a new database remember to name our database and then call it in our MVC.
 
