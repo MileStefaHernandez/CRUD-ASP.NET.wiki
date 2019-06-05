@@ -18,4 +18,5 @@ In this course you will learn the basics to perform the 4 basic operations for t
 ![Captura de pantalla (7)](https://user-images.githubusercontent.com/51369982/58926107-8b218600-870f-11e9-827a-df197c682270.png)
 
 4. Once our project has been created, a series of folders should appear to make a mess of ourselves. All this is automatic of visual study.
+
 ![Captura de pantalla (8)](https://user-images.githubusercontent.com/51369982/58926165-d20f7b80-870f-11e9-8b68-9fc84082cc59.png)
