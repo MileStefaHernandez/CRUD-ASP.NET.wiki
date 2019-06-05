@@ -41,3 +41,15 @@ In this course you will learn the basics to perform the 4 basic operations for t
 create usuarioDAo
 ![Captura de pantalla (23)](https://user-images.githubusercontent.com/51369982/58930855-fcb6ff80-8722-11e9-8ba3-fb3d8656e832.png)
 ![Captura de pantalla (24)](https://user-images.githubusercontent.com/51369982/58930918-253ef980-8723-11e9-90bf-cf53941e0038.png)
+ Create DAta model UsuarioDataModel
+
+![Captura de pantalla (26)](https://user-images.githubusercontent.com/51369982/58930962-59b2b580-8723-11e9-8f13-576f3b3d5b9f.png)
+![Captura de pantalla (27)](https://user-images.githubusercontent.com/51369982/58931021-97afd980-8723-11e9-947a-543c49d3d8dd.png)
+ Create UsuarioDataModel (Base de datos)
+
+![Captura de pantalla (28)](https://user-images.githubusercontent.com/51369982/58931073-d9d91b00-8723-11e9-9211-019dfc4ceb71.png)
+![Captura de pantalla (30)](https://user-images.githubusercontent.com/51369982/58931132-14db4e80-8724-11e9-83aa-23c56addb177.png)
+![Captura de pantalla (31)](https://user-images.githubusercontent.com/51369982/58931174-418f6600-8724-11e9-81da-4f63b2795475.png)
+![Captura de pantalla (32)](https://user-images.githubusercontent.com/51369982/58931217-78657c00-8724-11e9-9fec-34abd2ed8948.png)
+ create Table usuarios
+![Captura de pantalla (33)](https://user-images.githubusercontent.com/51369982/58931263-ae0a6500-8724-11e9-9f93-dfcb3e2d5896.png)
