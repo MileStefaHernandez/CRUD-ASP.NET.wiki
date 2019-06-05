@@ -91,13 +91,24 @@ Stored the information and without any error we proceed to update our database.
 ![Captura de pantalla (38)](https://user-images.githubusercontent.com/51369982/58931461-63d5b380-8725-11e9-8a1b-69322e67fc18.png)
 
  create usuarioDataModel
+
+To be able to call our database from the model we are going to create a folder with your name that we want to give you. We give it the name -> Add-> New elmento -> select Data -> the first option -> when we add the name it is necessary that it recognizes it as .edmx so that what is stored in the database can be visible in the view.
+
 ![Captura de pantalla (39)](https://user-images.githubusercontent.com/51369982/58931492-7fd95500-8725-11e9-9b1a-a05d91cc4711.png)
-![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931597-dd6da180-8725-11e9-9b73-bfc24c55e065.png)
 ![Captura de pantalla (53)](https://user-images.githubusercontent.com/51369982/58931731-71d80400-8726-11e9-8e3f-6098970da2ac.png)
+
+followed by another option that works with the database that depends on the database that we have, we will handle the first option -> EF design from the database -> next.
+
 ![Captura de pantalla (42)](https://user-images.githubusercontent.com/51369982/58931749-8ae0b500-8726-11e9-84de-5d6bea24ca2e.png)
+
+Here we create the database that we will call from the model, it gives us an automatic name and we only tell it -> next -> we select the tables with which we will work and -> next -> accept -> accept and we have created our access to the database that we will then call from the model.
+
 ![Captura de pantalla (43)](https://user-images.githubusercontent.com/51369982/58931786-acda3780-8726-11e9-8536-4d68dcf4f794.png)
 ![Captura de pantalla (51)](https://user-images.githubusercontent.com/51369982/58931880-07739380-8727-11e9-8ffb-426ad1a2133e.png)
 ![Captura de pantalla (54)](https://user-images.githubusercontent.com/51369982/58931932-4570b780-8727-11e9-825b-628c3cf1b3a5.png)
 ![Captura de pantalla (55)](https://user-images.githubusercontent.com/51369982/58931948-58838780-8727-11e9-89fd-d530ecc9a78e.png)
+
+When we accept it, it creates a diagram in which the tables are related to each other and in this way we will have access to the elements of the tables.
+
 ![Captura de pantalla (49)](https://user-images.githubusercontent.com/51369982/58932014-8cf74380-8727-11e9-9b5c-a450efdae72a.png)
 
