@@ -53,3 +53,8 @@ create usuarioDAo
 ![Captura de pantalla (32)](https://user-images.githubusercontent.com/51369982/58931217-78657c00-8724-11e9-9fec-34abd2ed8948.png)
  create Table usuarios
 ![Captura de pantalla (33)](https://user-images.githubusercontent.com/51369982/58931263-ae0a6500-8724-11e9-9f93-dfcb3e2d5896.png)
+![Captura de pantalla (34)](https://user-images.githubusercontent.com/51369982/58931327-ef027980-8724-11e9-9b89-656e6c996955.png)
+![Captura de pantalla (35)](https://user-images.githubusercontent.com/51369982/58931347-06d9fd80-8725-11e9-8fc2-8b01a838383f.png)
+![Captura de pantalla (36)](https://user-images.githubusercontent.com/51369982/58931370-1bb69100-8725-11e9-90fa-8ebea2013bf6.png)
+![Captura de pantalla (37)](https://user-images.githubusercontent.com/51369982/58931409-3be65000-8725-11e9-875a-7cb70519af2b.png)
+![Captura de pantalla (38)](https://user-images.githubusercontent.com/51369982/58931461-63d5b380-8725-11e9-8a1b-69322e67fc18.png)
