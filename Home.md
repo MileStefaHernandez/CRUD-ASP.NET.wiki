@@ -152,7 +152,29 @@ Let's start with defining the model we go to a user model; we are going to creat
         `public string Pais { get; set; }`
         `[Display (Name = "Sexo")]`
         `public string Genero { get; set; }`
-Mostrar Datos mediante una lista
+
+Show Data using a list of user
+
         'public List<UsuarioModel> Lista { get; set; }'
+
+This operation will allow saving users in a database.
+
+        public void GuardarUsuario() {
+            //1. instantiate the dao
+            UsuarioDao xyz = new UsuarioDao();
+            //2. invoke the save method
+            xyz.Crear(this);
+        }
+
+This method consults all the users from database
+        
+        public List<UsuarioModel> ObtenerUsuarios()
+        {
+            1. instantiate the dao
+            UsuarioDao dao = new UsuarioDao();
+            2. return the list of users from the dao
+            return dao.Consultar();
+        }
+   
 
 
