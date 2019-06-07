@@ -138,24 +138,31 @@ So far what we have done is: create our MVC, database, user data model (connecti
 Let's start with defining the model we go to a user model; we are going to create a class in which we define the data that will be stored as name, telephone, etc. In addition we must also give it an adequate size to store data that should be the same as the tables stored previously.
 
 'public class UsuarioModel'
+
     '{'
+
        ` [Display (Name = "Nombre completo")]`
         `[StringLength (maximumLength: 50)]`
         `public string Nombre { get; set; }`
+
         `[Display (Name = "Correo Electrónico")]`
         `[StringLength(maximumLength: 60, MinimumLength = 10)]`
         `[DataType (dataType:DataType.EmailAddress)]`
         `[EmailAddress]`
         `public string Email { get; set; }`
+
         `[StringLength(maximumLength: 30)]`
         `[Display (Name = "País de Origen")]`
         `public string Pais { get; set; }`
+
         `[Display (Name = "Sexo")]`
         `public string Genero { get; set; }`
 
+     '}'
 When creating our model you must also interact with the view and the controller accordingly, we must add them to the model by calling them using like this:
 
 `using System.ComponentModel.DataAnnotations;`
+
 `using Usuarios.Models.DataAccess;`
 
 Show Data using a list of user
@@ -164,22 +171,22 @@ Show Data using a list of user
 
 This operation will allow saving users in a database.
 
-        public void GuardarUsuario() {
+        'public void GuardarUsuario() {'
             //1. instantiate the dao
-            UsuarioDao xyz = new UsuarioDao();
+            'UsuarioDao xyz = new UsuarioDao();'
             //2. invoke the save method
-            xyz.Crear(this);
-        }
+            'xyz.Crear(this);'
+        '}'
 
 This method consults all the users from database
         
-        public List<UsuarioModel> ObtenerUsuarios()
-        {
+        'public List<UsuarioModel> ObtenerUsuarios()'
+        '{'
             1. instantiate the dao
-            UsuarioDao dao = new UsuarioDao();
+            'UsuarioDao dao = new UsuarioDao();'
             2. return the list of users from the dao
-            return dao.Consultar();
-        }
+           ' return dao.Consultar();'
+        '}'
    
 
 
