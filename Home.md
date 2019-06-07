@@ -187,6 +187,53 @@ This method consults all the users from database
             2. return the list of users from the dao
            ' return dao.Consultar();'
         '}'
-   
+
+In this way we add the information to the controller so that it becomes dynamic with the model; Like the model, the controller is in charge of sending information to the view so that the stored can be made visible for this we create a class calling at sight (Index created).
+
+        public ActionResult Index()
+        {}
+
+we will generate the countries in a drop-down list but you can instantiate them as username and equal to the other data
+            List<SelectListItem> PaisesRenderizar = new List<SelectListItem>();
+            PaisModel mipaisx = new PaisModel();
+            var listaPaises=mipaisx.ObtenerPaises();
+            foreach(var item in listaPaises)
+            {
+                SelectListItem i = new SelectListItem();
+                i.Text = item.Nombre;
+                i.Value = item.Codigo;
+                PaisesRenderizar.Add(i);
+            }
+
+            ViewBag.MisPaises = PaisesRenderizar;
+            return View();
+        }
+
+        [HttpPost]
+        public ActionResult Index(UsuarioModel usuarioModel)
+        {
+            if (ModelState.IsValid) { 
+                usuarioModel.GuardarUsuario();
+                //vamos a llamar a la pantalla de exito
+                return RedirectToAction("GuardadoExitoso");
+            }
+            else
+            {
+                return View(usuarioModel);
+            }
+
+        }
+
+        public ActionResult GuardadoExitoso()
+        {
+            return View();
+        }
+
+        public ActionResult MostrarUsuarios()
+        {
+            UsuarioModel usu = new UsuarioModel();
+            usu.Lista = usu.ObtenerUsuarios();
+            return View(usu);
+        }
 
 
