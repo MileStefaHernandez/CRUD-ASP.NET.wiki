@@ -153,6 +153,11 @@ Let's start with defining the model we go to a user model; we are going to creat
         `[Display (Name = "Sexo")]`
         `public string Genero { get; set; }`
 
+When creating our model you must also interact with the view and the controller accordingly, we must add them to the model by calling them using like this:
+
+`using System.ComponentModel.DataAnnotations;`
+`using Usuarios.Models.DataAccess;`
+
 Show Data using a list of user
 
         'public List<UsuarioModel> Lista { get; set; }'
