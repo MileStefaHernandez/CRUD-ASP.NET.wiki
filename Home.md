@@ -236,4 +236,60 @@ we will generate the countries in a drop-down list but you can instantiate them 
             return View(usu);
         }
 
+Realized our actions in the controller we go to the view created as it handles the functions in html will show the data that in the model and controller we request in the following way.
+
+To be visible the data we must call the model from the view in this way in the first line:
+`@model Usuarios.Models.UsuarioModel`
+
+In the same way that we generate data in html we will do it in ASP.NET.
+
+`<h2>Nueva suscripción</h2>`
+
+
+`@using (Html.BeginForm("Index", "Usuario", FormMethod.Post)) { `
+`<div class="form-group">`
+    `@Html.LabelFor(k => k.Nombre)`
+    `@Html.TextBoxFor(k => k.Nombre, new { @class = "form-control" })`
+    `@Html.ValidationMessageFor(k => k.Nombre," ", new { @class = "form-text text-danger" })`
+`</div>`
+
+
+`<div class="form-group">`
+    `@Html.LabelFor(k => k.Email)`
+    `@Html.TextBoxFor(k => k.Email, new { @class = "form-control" })`
+    `@Html.ValidationMessageFor(k=>k.Email,"", new { @class = "form-text text-danger" })`
+`</div>`
+
+
+`<div class="form-group">`
+    `@Html.LabelFor(k => k.Pais)`
+    `@Html.DropDownListFor(k=>k.Pais, (IEnumerable<SelectListItem>)ViewBag.MisPaises, new { @class = "form-control" })`
+    `@Html.ValidationMessageFor(k => k.Pais, "", new { @class = "form-text text-danger" })`
+`</div>`
+
+`<div class="form-group">`
+    `@Html.LabelFor(k => k.Genero)`
+    `Masculino @Html.RadioButtonFor(k => k.Genero, "M")`
+    `Femenino @Html.RadioButtonFor(k => k.Genero, "F")`
+    `@Html.ValidationMessageFor(k => k.Genero, "", new { @class = "form-text text-danger" })`
+`</div>`
+
+`<div class="form-group">`
+    `<button class="btn btn-success" type="submit">Suscribete!!</button>`
+`</div>`
+
+`}`
+
+This is how our vision is once this process is complete
+
+vistaaaaa fotooo
+
+
+Store several data and once shown in the table we proceed to the data can be;
+Created, Updated, Deleted in this way:
+
+
+
+
+
 
