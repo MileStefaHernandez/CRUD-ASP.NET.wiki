@@ -134,5 +134,24 @@ When we accept it, it creates a diagram in which the tables are related to each 
 
 ## **Programming MVC**
 So far what we have done is: create our MVC, database, user data model (connection to the database) now we proceed to the programming of our MVC so that we can make our CRUD according to the data we have.
-`https://github.com/MileStefaHernandez/CRUD-ASP.NET/blob/master/Model/UsuarioModel`
+
+Let's start with defining the model we go to a user model; we are going to create a class in which we define the data that will be stored as name, telephone, etc. In addition we must also give it an adequate size to store data that should be the same as the tables stored previously.
+
+`public class UsuarioModel
+    {
+        [Display (Name = "Nombre completo")]
+        [StringLength (maximumLength: 50)]
+        public string Nombre { get; set; }
+        [Display (Name = "Correo Electrónico")]
+        [StringLength(maximumLength: 60, MinimumLength = 10)]
+        [DataType (dataType:DataType.EmailAddress)]
+        [EmailAddress]
+        public string Email { get; set; }
+        [StringLength(maximumLength: 30)]
+        [Display (Name = "País de Origen")]
+        public string Pais { get; set; }
+        [Display (Name = "Sexo")]
+        public string Genero { get; set; }
+
+        public List<UsuarioModel> Lista { get; set; }`
 
