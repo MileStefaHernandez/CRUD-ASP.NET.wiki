@@ -320,9 +320,20 @@ Then we go to the model to add to the modification method.
          Dao.Update user (this);
          }
 
+In the same way you must show the changes made by modifying them, we can create another view to see the changes made
 
+In the same way it must show the changes made when modifying them we can create another view to see the changes made as the index only that we will no longer call the index but the method of modifying
+          @using (Html.BeginForm ("**Modify**", "User", FormMethod.Post))
 
+![Captura de pantalla (62)](https://user-images.githubusercontent.com/51369982/59140856-147fc500-8969-11e9-9c21-623f33fa7602.png)
 
+![Captura de pantalla (63)](https://user-images.githubusercontent.com/51369982/59140864-3ed18280-8969-11e9-9149-bfe98f8318f0.png)
+
+![Captura de pantalla (64)](https://user-images.githubusercontent.com/51369982/59140869-4ee96200-8969-11e9-8195-e288ef285aad.png)
+
+![Captura de pantalla (65)](https://user-images.githubusercontent.com/51369982/59140874-645e8c00-8969-11e9-8832-3c7ddef01815.png)
+
+In this way we finalize I hope its help now we will do it for Country and Gender adicoonal that the task of data deletion.
 
 
 
