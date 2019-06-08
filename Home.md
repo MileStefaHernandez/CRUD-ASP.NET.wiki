@@ -288,9 +288,38 @@ Add the data and save what we have stored creating an additional view that does 
 
 ![Captura de pantalla (60)](https://user-images.githubusercontent.com/51369982/59140521-48a4b700-8964-11e9-9b1c-2771392fa64e.png)
 
+![Captura](https://user-images.githubusercontent.com/51369982/59140671-7559ce00-8966-11e9-8bb5-1044d552c5e8.PNG)
 
 Store several data and once shown in the table we proceed to the data can be;
-Created, Updated, Deleted in this way:
+Created, Updated, Deleted in this way:To edit the data we go to the controller to create another class that allows to modify the user.
+
+         Public ActionResult Modify (Decimal Id)
+         {
+          Return Countries ();
+          UserModel usu = new UserModel ();
+          usu = usu.ObtainUser (Id);
+          back See (usu);
+          }
+
+Then we go to the model to add to the modification method.
+
+       Public list <UserModel> ConsultUsers ()
+       {
+          //1. Instancie  Dao
+          Useranda userDao = new Useranda ();
+         // two. Summon the dao
+         List <UserModel> results = userData.Consult ();
+         // 3. Include business validations
+         // 4. Return the guest
+         return results
+         }
+
+         Update of public void user ()
+         {
+         Useranda userDao = new Useranda ();
+         Dao.Update user (this);
+         }
+
 
 
 
