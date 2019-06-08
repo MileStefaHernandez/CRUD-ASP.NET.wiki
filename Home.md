@@ -271,11 +271,22 @@ In the same way that we generate data in html we will do it in ASP.NET.
        <div class="form-group">
             <button class="btn btn-success" type="submit">Subscribe!!</button>
        </div>
-  }
+       }
 
 This is how our vision is once this process is complete
 
-vistaaaaa fotooo
+![Captura de pantalla (58)](https://user-images.githubusercontent.com/51369982/59140429-a0dab980-8962-11e9-8cc7-be056ebfd328.png)
+
+![Captura de pantalla (59)](https://user-images.githubusercontent.com/51369982/59140518-33c82380-8964-11e9-99f4-e209ed0dccaf.png)
+
+Add the data and save what we have stored creating an additional view that does not ensure that if the data was saved:
+     @{
+     viewBag.Title = "Saved Successful";
+     }
+    <h2> User saved successfully</h2>
+    <a href="/User/ObtenerUsuarios" class="btn btn-success">Ver list of user &raquo;</a>
+
+![Captura de pantalla (60)](https://user-images.githubusercontent.com/51369982/59140521-48a4b700-8964-11e9-9b1c-2771392fa64e.png)
 
 
 Store several data and once shown in the table we proceed to the data can be;
