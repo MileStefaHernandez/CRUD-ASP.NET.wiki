@@ -137,148 +137,141 @@ So far what we have done is: create our MVC, database, user data model (connecti
 
 Let's start with defining the model we go to a user model; we are going to create a class in which we define the data that will be stored as name, telephone, etc. In addition we must also give it an adequate size to store data that should be the same as the tables stored previously.
 
-'public class UsuarioModel'
+       public class UserModel{
+       [Display (Name = "Name full")]
+       [StringLength (maximumLength: 50)]
+       public string Name { get; set; }
 
-    '{'
+       [Display (Name = "Email")]
+       [StringLength(maximumLength: 60, MinimumLength = 10)]
+       [DataType (dataType:DataType.EmailAddress)]
+       [EmailAddress]`
+       public string Email { get; set; }
 
-       ` [Display (Name = "Nombre completo")]`
-        `[StringLength (maximumLength: 50)]`
-        `public string Nombre { get; set; }`
+       [StringLength(maximumLength: 30)]
+       [Display (Name = "Country of origin")]
+       public string Country { get; set; }
 
-        `[Display (Name = "Correo Electrónico")]`
-        `[StringLength(maximumLength: 60, MinimumLength = 10)]`
-        `[DataType (dataType:DataType.EmailAddress)]`
-        `[EmailAddress]`
-        `public string Email { get; set; }`
+        [Display (Name = "Sex")]
+        public string Gender { get; set; }
+       }
 
-        `[StringLength(maximumLength: 30)]`
-        `[Display (Name = "País de Origen")]`
-        `public string Pais { get; set; }`
-
-        `[Display (Name = "Sexo")]`
-        `public string Genero { get; set; }`
-
-     '}'
 When creating our model you must also interact with the view and the controller accordingly, we must add them to the model by calling them using like this:
 
-`using System.ComponentModel.DataAnnotations;`
+      using System.ComponentModel.DataAnnotations;
 
-`using Usuarios.Models.DataAccess;`
+      using Usuarios.Models.DataAccess;
 
 Show Data using a list of user
 
-        'public List<UsuarioModel> Lista { get; set; }'
+        public List<UserModel> Lista { get; set; }
 
 This operation will allow saving users in a database.
 
-        'public void GuardarUsuario() {'
+        public void SaveUser() {
             //1. instantiate the dao
-            'UsuarioDao xyz = new UsuarioDao();'
+            'UserDao xyz = new UserDao();'
             //2. invoke the save method
-            'xyz.Crear(this);'
-        '}'
+            'xyz.Created(this);'
+        }
 
 This method consults all the users from database
         
-        'public List<UsuarioModel> ObtenerUsuarios()'
-        '{'
+        public List<UsuarioModel> ObtainUsers()
+        {
             1. instantiate the dao
-            'UsuarioDao dao = new UsuarioDao();'
+            UserDao dao = new UseroDao();
             2. return the list of users from the dao
-           ' return dao.Consultar();'
-        '}'
+            return dao.Consult();
+        } 
 
 In this way we add the information to the controller so that it becomes dynamic with the model; Like the model, the controller is in charge of sending information to the view so that the stored can be made visible for this we create a class calling at sight (Index created).
 
-        public ActionResult Index()
-        {}
+        public ActionResult Index(){}
 
 we will generate the countries in a drop-down list but you can instantiate them as username and equal to the other data
-            List<SelectListItem> PaisesRenderizar = new List<SelectListItem>();
-            PaisModel mipaisx = new PaisModel();
-            var listaPaises=mipaisx.ObtenerPaises();
-            foreach(var item in listaPaises)
+            
+            List<SelectListItem> CountriesRenderize = new List<SelectListItem>();
+            CountryModel micountryx = new CountryModel();
+            var listCountry=micountryx.ObtainCountrys();
+            foreach(var item in listCountry)
             {
                 SelectListItem i = new SelectListItem();
-                i.Text = item.Nombre;
-                i.Value = item.Codigo;
-                PaisesRenderizar.Add(i);
+                i.Text = item.Name;
+                i.Value = item.Code;
+                CountriesRenderize.Add(i);
             }
 
-            ViewBag.MisPaises = PaisesRenderizar;
+            ViewBag.MyCountries = CountriesRenderize;
             return View();
         }
 
         [HttpPost]
-        public ActionResult Index(UsuarioModel usuarioModel)
+        public ActionResult Index(UserModel userModel)
         {
             if (ModelState.IsValid) { 
-                usuarioModel.GuardarUsuario();
-                //vamos a llamar a la pantalla de exito
-                return RedirectToAction("GuardadoExitoso");
+                userModel.SaveUser();
+               //let's call the success screen
+                return RedirectToAction("Saved Successful");
             }
             else
             {
-                return View(usuarioModel);
+                return View(userModel);
             }
 
         }
 
-        public ActionResult GuardadoExitoso()
+        public ActionResult Saved Successful()
         {
             return View();
         }
 
-        public ActionResult MostrarUsuarios()
+        public ActionResult ShowUsers()
         {
-            UsuarioModel usu = new UsuarioModel();
-            usu.Lista = usu.ObtenerUsuarios();
+            UserModel usu = new UserModel();
+            usu.List = usu.ObtainUsers();
             return View(usu);
         }
 
 Realized our actions in the controller we go to the view created as it handles the functions in html will show the data that in the model and controller we request in the following way.
 
 To be visible the data we must call the model from the view in this way in the first line:
-`@model Usuarios.Models.UsuarioModel`
+  @model Usuarios.Models.UsuarioModel
 
 In the same way that we generate data in html we will do it in ASP.NET.
 
-`<h2>Nueva suscripción</h2>`
+        <h2>New  subscription</h2>
+        @using (Html.BeginForm("Index", "User, FormMethod.Post)) {
+        <div class="form-group">
+             @Html.LabelFor(k => k.Name)
+             @Html.TextBoxFor(k => k.Name, new { @class = "form-control" })`
+             @Html.ValidationMessageFor(k => k.Name," ", new { @class = "form-text text-danger" })
+        </div>`
 
+        <div class="form-group">
+             @Html.LabelFor(k => k.Email)
+             @Html.TextBoxFor(k => k.Email, new { @class = "form-control" })
+             @Html.ValidationMessageFor(k=>k.Email,"", new { @class = "form-text text-danger" })
+       </div>
 
-`@using (Html.BeginForm("Index", "Usuario", FormMethod.Post)) { `
-`<div class="form-group">`
-    `@Html.LabelFor(k => k.Nombre)`
-    `@Html.TextBoxFor(k => k.Nombre, new { @class = "form-control" })`
-    `@Html.ValidationMessageFor(k => k.Nombre," ", new { @class = "form-text text-danger" })`
-`</div>`
+       <div class="form-group">
+            @Html.LabelFor(k => k.Country)
+            @Html.DropDownListFor(k=>k.Country, (IEnumerable<SelectListItem>)ViewBag.MyCountries, new { @class = "form- 
+            control"})
+            @Html.ValidationMessageFor(k => k.Country, "", new { @class = "form-text text-danger" })
+       </div>
 
+        <div class="form-group">`
+            @Html.LabelFor(k => k.Gender)`
+            male @Html.RadioButtonFor(k => k.Gender, "M")
+            female @Html.RadioButtonFor(k => k.Gender, "F")
+            @Html.ValidationMessageFor(k => k.Gender, "", new { @class = "form-text text-danger" })
+       </div>
 
-`<div class="form-group">`
-    `@Html.LabelFor(k => k.Email)`
-    `@Html.TextBoxFor(k => k.Email, new { @class = "form-control" })`
-    `@Html.ValidationMessageFor(k=>k.Email,"", new { @class = "form-text text-danger" })`
-`</div>`
-
-
-`<div class="form-group">`
-    `@Html.LabelFor(k => k.Pais)`
-    `@Html.DropDownListFor(k=>k.Pais, (IEnumerable<SelectListItem>)ViewBag.MisPaises, new { @class = "form-control" })`
-    `@Html.ValidationMessageFor(k => k.Pais, "", new { @class = "form-text text-danger" })`
-`</div>`
-
-`<div class="form-group">`
-    `@Html.LabelFor(k => k.Genero)`
-    `Masculino @Html.RadioButtonFor(k => k.Genero, "M")`
-    `Femenino @Html.RadioButtonFor(k => k.Genero, "F")`
-    `@Html.ValidationMessageFor(k => k.Genero, "", new { @class = "form-text text-danger" })`
-`</div>`
-
-`<div class="form-group">`
-    `<button class="btn btn-success" type="submit">Suscribete!!</button>`
-`</div>`
-
-`}`
+       <div class="form-group">
+            <button class="btn btn-success" type="submit">Subscribe!!</button>
+       </div>
+  }
 
 This is how our vision is once this process is complete
 
